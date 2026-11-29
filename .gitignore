@@ -2,3 +2,13 @@ tmp/
 lex.yy.c
 a.out
 tokens
+.DS_Store
+/calculator.tab.c
+/calculator.tab.h
+/calculator.output
+/scanner.cpp
+/lab6_task1
+/ex[1-7]
+/task1
+/task2
+/2023554_cs424_*/
