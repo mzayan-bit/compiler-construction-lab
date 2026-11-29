@@ -1,23 +1,24 @@
-# Compiler Construction — Labs 1 and 2
+# Compiler Construction Lab
 
-These solutions follow the first two labs in `CS424-L Manual.pdf`:
+CS424 lab exercises using Flex, C/C++, and Bison.
 
-- Lab 1, printed pages 1–7: Flex file structure, regular expressions, `yytext`, `yyleng`, `yyin`, counters, and returning tokens.
-- Lab 2, printed pages 1–3: the same Flex approach, with `yylex()` in a loop and a `switch` to display tokens.
+## Labs
 
-The programs use Flex and basic C. There is no Bison, parser, C++ library, or separate framework. Each `.l` file is complete on its own. Repeated exercises have separate files so either lab can be used independently.
+| Lab | Topic | Instructions |
+| --- | --- | --- |
+| 1 and 2 | Names, numbers, text counts, and tokens | Examples below |
+| 3 | Recursive descent predictive parsing | [lab3/README.txt](lab3/README.txt) |
+| 4 | Symbol tables and nested scopes | [lab4/README.txt](lab4/README.txt) |
+| 5 | Syntax trees and loops | [lab5/README.txt](lab5/README.txt) |
+| 6 | Arithmetic calculator using Bison | [lab6/README.txt](lab6/README.txt) |
 
-## Setup
+Each lab includes source files and sample inputs. Submission reports, screenshots, ZIP archives, and generated build files are kept locally.
 
-The existing macOS tools were checked: Flex 2.6.4 and Apple Clang 21. A small Flex program was compiled and run successfully. No extra software installation was needed.
+## Running the programs
 
-Open a terminal in this folder:
+Install Flex and a C/C++ compiler. Lab 6 also requires Bison. Run commands from the repository root.
 
-```sh
-cd /Users/zayan/Documents/compiler_lab
-```
-
-Build one exercise at a time, exactly as shown in the manual:
+For example, build and run the first exercise:
 
 ```sh
 flex lab1/ex1_names.l
@@ -25,7 +26,9 @@ gcc lex.yy.c -o names
 ./names samples/program.c
 ```
 
-`%option noyywrap` is used exactly as in the manual, so no extra Flex library is needed when linking.
+For Labs 3-6, use the commands in each lab's README.
+
+## Labs 1 and 2
 
 ## Exercises
 

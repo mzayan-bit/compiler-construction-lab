@@ -12,3 +12,10 @@ tokens
 /task1
 /task2
 /2023554_cs424_*/
+*.zip
+*.pdf
+*.png
+/images/
+/output/
+/SUBMISSION_README.txt
+/names
