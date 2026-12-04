@@ -11,12 +11,13 @@ CS424 lab exercises using Flex, C/C++, and Bison.
 | 4 | Symbol tables and nested scopes | [lab4/README.txt](lab4/README.txt) |
 | 5 | Syntax trees and loops | [lab5/README.txt](lab5/README.txt) |
 | 6 | Arithmetic calculator using Bison | [lab6/README.txt](lab6/README.txt) |
+| 7 | Ambiguous grammars and operator precedence | [lab7/README.txt](lab7/README.txt) |
 
 Each lab includes source files and sample inputs. Submission reports, screenshots, ZIP archives, and generated build files are kept locally.
 
 ## Running the programs
 
-Install Flex and a C/C++ compiler. Lab 6 also requires Bison. Run commands from the repository root.
+Install Flex and a C/C++ compiler. Labs 6 and 7 also require Bison. Run commands from the repository root.
 
 For example, build and run the first exercise:
 
@@ -26,7 +27,7 @@ gcc lex.yy.c -o names
 ./names samples/program.c
 ```
 
-For Labs 3-6, use the commands in each lab's README.
+For Labs 3-7, use the commands in each lab's README.
 
 ## Labs 1 and 2
 
