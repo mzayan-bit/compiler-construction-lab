@@ -24,3 +24,9 @@ tokens
 /lab7.output
 /lab7_scanner.cpp
 /lab7_task1
+/lab8_task*.tab.c
+/lab8_task*.tab.h
+/lab8_task*.output
+/lab8_scan*.cpp
+/lab8_task1
+/lab8_task2

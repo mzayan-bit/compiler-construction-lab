@@ -1,0 +1,5 @@
+while(a) {
+    if(b) b=b-1;
+    do c=c+1; while(c-3);
+    a=a-1;
+}
