@@ -32,3 +32,9 @@ tokens
 /lab8_task2
 /lab9_scan.cpp
 /lab9_task1
+/lab10_task*.tab.c
+/lab10_task*.tab.h
+/lab10_task*.output
+/lab10_scan*.cpp
+/lab10_task1
+/lab10_task2

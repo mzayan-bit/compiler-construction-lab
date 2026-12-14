@@ -1,0 +1,7 @@
+if(a<b) {
+    if(c<d) {
+        if(e<f) x=1;
+        else x=2;
+    } else x=3;
+} else x=4;
+y=5;

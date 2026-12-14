@@ -14,12 +14,13 @@ CS424 lab exercises using Flex, C/C++, and Bison.
 | 7 | Ambiguous grammars and operator precedence | [lab7/README.txt](lab7/README.txt) |
 | 8 | Syntax trees and intermediate code | [lab8/README.txt](lab8/README.txt) |
 | 9 | Top-down expression code generation | [lab9/README.txt](lab9/README.txt) |
+| 10 | Logical expressions and if/else jumping code | [lab10/README.txt](lab10/README.txt) |
 
 Each lab includes source files and sample inputs. Submission reports, screenshots, ZIP archives, and generated build files are kept locally.
 
 ## Running the programs
 
-Install Flex and a C/C++ compiler. Labs 6-8 also require Bison. Run commands from the repository root.
+Install Flex and a C/C++ compiler. Labs 6-8 and Lab 10 also require Bison. Run commands from the repository root.
 
 For example, build and run the first exercise:
 
@@ -29,7 +30,7 @@ gcc lex.yy.c -o names
 ./names samples/program.c
 ```
 
-For Labs 3-9, use the commands in each lab's README.
+For Labs 3-10, use the commands in each lab's README.
 
 ## Labs 1 and 2
 
